@@ -12,9 +12,29 @@
   "contributes": {
     "themes": [
       {
-        "label": "blackhole-theme",
+        "label": "Blackhole Purple",
         "uiTheme": "vs-dark",
-        "path": "./themes/blackhole-theme-color-theme.json"
+        "path": "./themes/blackhole-purple-color-theme.json"
+      },
+      {
+        "label": "Blackhole Neon Purple",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blackhole-neon-purple-color-theme.json"
+      },
+      {
+        "label": "Blackhole Blue Cyan",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blackhole-blue-cyan-color-theme.json"
+      },
+      {
+        "label": "Blackhole Red Orange",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blackhole-red-orange-color-theme.json"
+      },
+      {
+        "label": "Blackhole Green Teal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/blackhole-green-teal-color-theme.json"
       }
     ]
   }
