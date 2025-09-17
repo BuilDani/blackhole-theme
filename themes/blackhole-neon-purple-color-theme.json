@@ -1,6 +1,17 @@
 {
-  "name": "Black Hole Cosmic Neon Purple",
+  "name": "blackhole-cosmic-neon-purple",
+  "displayName": "Black Hole Cosmic Neon Purple",
   "type": "dark",
+  "publisher": "BuilDani",
+  "version": "0.0.1",
+  "description": "A cosmic neon purple theme with a blackhole vibe.",
+    "repository": {
+    "type": "git",
+    "url": "https://github.com/BuilDani/blackhole-theme"
+  },
+  "license": "MIT",
+  "categories": ["Themes"],
+  "icon": "icon.png",
   "colors": {
     "editor.background": "#0B0C10",
     "editor.foreground": "#E6F1FF",
